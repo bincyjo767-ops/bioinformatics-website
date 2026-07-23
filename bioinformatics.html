@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bioinformatics</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#041b2d,#063852,#011627,#0a192f);
+
+overflow:hidden;
+
+color:white;
+
+}
+
+/* Animated Background */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+width:200%;
+
+height:200%;
+
+background:
+
+radial-gradient(circle,#00ffff33 2px,transparent 3px),
+
+radial-gradient(circle,#66fcf144 3px,transparent 4px);
+
+background-size:90px 90px;
+
+animation:stars 25s linear infinite;
+
+z-index:-3;
+
+}
+
+@keyframes stars{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(-120px);
+
+}
+
+}
+
+/* DNA */
+
+.dna{
+
+position:absolute;
+
+left:40px;
+
+top:0;
+
+height:100%;
+
+width:60px;
+
+}
+
+.strand{
+
+position:absolute;
+
+width:8px;
+
+height:100%;
+
+background:linear-gradient(#00ffff,#00ff99);
+
+border-radius:10px;
+
+animation:wave 4s infinite ease-in-out;
+
+}
+
+.strand:nth-child(2){
+
+left:40px;
+
+animation-delay:2s;
+
+}
+
+@keyframes wave{
+
+0%{
+
+transform:translateX(0);
+
+}
+
+50%{
+
+transform:translateX(30px);
+
+}
+
+100%{
+
+transform:translateX(0);
+
+}
+
+}
+
+/* Glass Card */
+
+.container{
+
+width:80%;
+
+max-width:900px;
+
+margin:50px auto;
+
+padding:40px;
+
+background:rgba(255,255,255,0.08);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.2);
+
+border-radius:25px;
+
+box-shadow:0 0 40px cyan;
+
+text-align:center;
+
+}
+
+/* Heading */
+
+h1{
+
+font-size:50px;
+
+color:#66fcf1;
+
+text-shadow:0 0 25px cyan;
+
+animation:glow 2s infinite alternate;
+
+}
+
+@keyframes glow{
+
+from{
+
+text-shadow:0 0 10px cyan;
+
+}
+
+to{
+
+text-shadow:0 0 35px #00ffff;
+
+}
+
+}
+
+h2{
+
+margin-top:30px;
+
+color:#9dfcff;
+
+}
+
+p{
+
+font-size:18px;
+
+line-height:1.8;
+
+margin:20px;
+
+}
+
+/* Image */
+
+img{
+
+width:300px;
+
+border-radius:20px;
+
+box-shadow:0 0 30px cyan;
+
+transition:.5s;
+
+}
+
+img:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 0 50px #00ffff;
+
+}
+
+/* Button */
+
+a{
+
+display:inline-block;
+
+margin-top:20px;
+
+padding:12px 25px;
+
+border-radius:50px;
+
+background:cyan;
+
+color:black;
+
+text-decoration:none;
+
+font-weight:bold;
+
+transition:.4s;
+
+}
+
+a:hover{
+
+background:white;
+
+transform:scale(1.08);
+
+}
+
+/* Lists */
+
+ul,ol{
+
+text-align:left;
+
+display:inline-block;
+
+margin-top:20px;
+
+font-size:18px;
+
+line-height:2;
+
+}
+
+/* Floating glowing particles */
+
+.particle{
+
+position:absolute;
+
+width:8px;
+
+height:8px;
+
+background:#00ffff;
+
+border-radius:50%;
+
+box-shadow:0 0 15px cyan;
+
+animation:float 10s linear infinite;
+
+opacity:.7;
+
+}
+
+@keyframes float{
+
+from{
+
+transform:translateY(100vh);
+
+}
+
+to{
+
+transform:translateY(-100px);
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="dna">
+
+<div class="strand"></div>
+
+<div class="strand"></div>
+
+</div>
+
+<div class="particle" style="left:15%;animation-delay:1s;"></div>
+<div class="particle" style="left:30%;animation-delay:3s;"></div>
+<div class="particle" style="left:45%;animation-delay:5s;"></div>
+<div class="particle" style="left:60%;animation-delay:2s;"></div>
+<div class="particle" style="left:75%;animation-delay:4s;"></div>
+<div class="particle" style="left:90%;animation-delay:6s;"></div>
+
+<div class="container">
+
+<h1>🧬 BIOINFORMATICS</h1>
+
+<p>
+
+Bioinformatics is an interdisciplinary field that integrates biology,
+computer science, mathematics, and information technology to analyze,
+interpret, and visualize biological data such as DNA, RNA, and proteins.
+
+</p>
+
+<h2>Bioinformatics Image</h2>
+
+<img src="bioinformatics.jpg" alt="Bioinformatics">
+
+<br>
+
+<a href="https://en.wikipedia.org/wiki/Bioinformatics" target="_blank">
+Explore Bioinformatics
+</a>
+
+<h2>Applications</h2>
+
+<ul>
+
+<li>🧬 Genome Sequencing</li>
+
+<li>💊 Drug Discovery</li>
+
+<li>🩺 Disease Diagnosis</li>
+
+<li>🧫 Protein Structure Prediction</li>
+
+<li>🤖 AI in Healthcare</li>
+
+</ul>
+
+<h2>Workflow</h2>
+
+<ol>
+
+<li>Collect Biological Data</li>
+
+<li>Store in Databases</li>
+
+<li>Analyze using Bioinformatics Tools</li>
+
+<li>Interpret Results</li>
+
+<li>Apply in Medical Research</li>
+
+</ol>
+
+</div>
+
+</body>
+
+</html>
